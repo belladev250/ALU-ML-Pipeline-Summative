@@ -3,6 +3,11 @@ Load testing with Locust for Fruit Classification API
 Tests the API under heavy load and measures response times
 """
 
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 from locust import HttpUser, task, between
 import random
 import io
